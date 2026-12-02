@@ -65,7 +65,9 @@
             <li><strong>Presence</strong>: whether you are online and which room you have open. This is kept in memory only.</li>
             <li><strong>Notifications</strong>: if you allow notifications, we store a push token, the device platform and the app language, so that Firebase Cloud Messaging can deliver them.</li>
             <li><strong>Calls</strong>: who called whom, when, and the call state. Voice and video are carried in real time and are <strong>not recorded</strong>.</li>
-            <li><strong>Wallet</strong>: your coin balance, daily check-ins, top-up orders and virtual item purchases. Payment card details are handled by the payment provider and never reach us.</li>
+            <li><strong>Wallet</strong>: your coin balance, daily check-ins, top-up orders, virtual item purchases, the items you wear and the items you use (for example a profile boost).</li>
+            <li><strong>Yapee Plus</strong>: whether Plus is active and until when, whether you used the free trial, Plus gifts you gave or received (and from whom), when monthly gifts were added, and whether you show the Plus badge.</li>
+            <li><strong>In-app purchases</strong>: when you buy coins or Yapee Plus in the Android app, Google Play processes the payment. We receive the product, the Google Play order ID, the purchase time and state, and a purchase token that we use only to verify the purchase with Google. We store a one-way hash of the token, not the token itself. Your card or other payment details are handled by Google and never reach us.</li>
         </ul>
         <h3>Nearby (optional)</h3>
         <ul>
@@ -85,14 +87,14 @@
         <ul>
             <li>To create and secure your account, deliver messages, calls and notifications, show content to the audience you chose, and run games and rooms.</li>
             <li>To prevent spam, fraud and abuse, investigate reports, and enforce our <a href="../terms/index.html">Terms and Community Rules</a>.</li>
-            <li>To process coin top-ups and purchases, and to answer support and privacy requests.</li>
+            <li>To verify and deliver coin and Yapee Plus purchases, give Plus benefits while Plus is active, prevent payment fraud and repeated claims, and answer support and privacy requests.</li>
         </ul>
 
         <h2 id="providers">4. Service Providers</h2>
         <ul>
             <li><strong>Cloud servers</strong> that host our databases and APIs.</li>
             <li><strong>Google and Microsoft</strong>: sign-in, if you choose it.</li>
-            <li><strong>Google Play</strong>: app distribution. A <strong>payment provider</strong> processes coin top-ups where offered.</li>
+            <li><strong>Google Play</strong>: app distribution and in-app payments for coins and Yapee Plus.</li>
             <li><strong>Google Firebase Cloud Messaging</strong>: push notifications.</li>
             <li><strong>Cloudinary</strong>: storage and delivery of the photos you send.</li>
             <li><strong>LiveKit</strong> and TURN relay servers: real-time voice and video.</li>
@@ -112,13 +114,13 @@
         <h2 id="retention">6. Retention and Deletion</h2>
         <p>Our servers delete old data automatically:</p>
         <ul>
-            <li><strong>Messages</strong>: the server keeps a short window: room messages for 3 days (up to the newest 300 per room), and direct and group messages for 7 days (up to the newest 500). Your longer history stays on your own device.</li>
+            <li><strong>Messages</strong>: the server keeps a short window: room messages for 3 days (up to the newest 300 per room), and direct and group messages for 7 days (up to the newest 500). When a Yapee Plus member writes in a direct or group conversation, the server keeps that conversation for up to 180 days (up to the newest 3,000 messages) while their Plus lasts; after that the 7-day window applies again. Your longer history stays on your own device.</li>
             <li><strong>Stories</strong> last 24 hours. Deleted posts and comments are purged after 30 days.</li>
             <li><strong>Notifications</strong>: 30 days after they are read, and 90 days at most. <strong>Call records</strong>: 90 days. <strong>Finished games</strong>: 30 days. <strong>Check-in history</strong>: 120 days. <strong>Resolved reports</strong>: 1 year.</li>
             <li><strong>Sessions</strong>, which include IP addresses, are deleted within 30 days after they expire or are revoked.</li>
-            <li><strong>Coin and payment records</strong> are kept as long as needed for accounting, refunds and fraud prevention.</li>
+            <li><strong>Coin, Yapee Plus and payment records</strong> (including Google Play order IDs) are kept as long as needed for accounting, refunds and fraud prevention.</li>
         </ul>
-        <p>When you <a href="delete-account.html">delete your account</a>, we remove your sign-in details, profile, posts, comments, stories, Nearby location and AI-character memory. Short-lived copies may remain in backups until they are overwritten.</p>
+        <p>When you <a href="delete-account.html">delete your account</a>, we remove your sign-in details, profile, posts, comments, stories, Nearby location, AI-character memory, Yapee Plus status and the items you wear. Purchase records are kept as described above. Short-lived copies may remain in backups until they are overwritten.</p>
 
         <h2 id="security">7. Data Security</h2>
         <div class="important-note">
