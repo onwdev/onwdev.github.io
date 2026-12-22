@@ -4,171 +4,213 @@
  "apps": {
   "io.github.onwdev.animalrushcasualgame": {
    "on": true,
-   "w": 0
+   "w": 0,
+   "latest": 21267
   },
   "io.github.onwdev.asteroiddriftarcadegame": {
    "on": true,
-   "w": 0
+   "w": 0,
+   "latest": 21267
   },
   "io.github.onwdev.balloonshootercasualgame": {
    "on": true,
-   "w": 0
+   "w": 0,
+   "latest": 21267
   },
   "io.github.onwdev.brickstackpuzzlegame": {
    "on": true,
-   "w": 0
+   "w": 0,
+   "latest": 21268
   },
   "io.github.onwdev.bubblestormpuzzlegame": {
    "on": true,
-   "w": 0
+   "w": 0,
+   "latest": 21268
   },
   "io.github.onwdev.chesskingboardgame": {
    "on": true,
-   "w": 0
+   "w": 0,
+   "latest": 21267
   },
   "io.github.onwdev.cityswingarcadegame": {
    "on": true,
-   "w": 0
+   "w": 0,
+   "latest": 21268
   },
   "io.github.onwdev.crosscanyonarcadegame": {
    "on": true,
-   "w": 0
+   "w": 0,
+   "latest": 21268
   },
   "io.github.onwdev.crystalblastactiongame": {
    "on": true,
-   "w": 0
+   "w": 0,
+   "latest": 21268
   },
   "io.github.onwdev.cyberdefensearcadegame": {
    "on": true,
-   "w": 0
+   "w": 0,
+   "latest": 21267
   },
   "io.github.onwdev.eagleforestadventuregame": {
    "on": true,
-   "w": 0
+   "w": 0,
+   "latest": 21268
   },
   "io.github.onwdev.eaglefurystrategygame": {
    "on": true,
-   "w": 0
+   "w": 0,
+   "latest": 21268
   },
   "io.github.onwdev.fruitcatchercasualgame": {
    "on": true,
-   "w": 0
+   "w": 0,
+   "latest": 21268
   },
   "io.github.onwdev.fruitclickercasualgame": {
    "on": true,
-   "w": 0
+   "w": 0,
+   "latest": 21267
   },
   "io.github.onwdev.galaxyguardianarcadegame": {
    "on": true,
-   "w": 0
+   "w": 0,
+   "latest": 21268
   },
   "io.github.onwdev.gomokucaroboardgame": {
    "on": true,
-   "w": 0
+   "w": 0,
+   "latest": 21267
   },
   "io.github.onwdev.hangmanwordgame": {
    "on": true,
-   "w": 0
+   "w": 0,
+   "latest": 21267
   },
   "io.github.onwdev.hexrubyboardgame": {
    "on": true,
-   "w": 0
+   "w": 0,
+   "latest": 21267
   },
   "io.github.onwdev.jewelsmemorypuzzlegame": {
    "on": true,
-   "w": 0
+   "w": 0,
+   "latest": 21268
   },
   "io.github.onwdev.kitchenrushcasualgame": {
    "on": true,
-   "w": 0
+   "w": 0,
+   "latest": 21267
   },
   "io.github.onwdev.lanecarracinggame": {
    "on": true,
-   "w": 0
+   "w": 0,
+   "latest": 21267
   },
   "io.github.onwdev.lunarspacemanarcadegame": {
    "on": true,
-   "w": 0
+   "w": 0,
+   "latest": 21267
   },
   "io.github.onwdev.minedetectorpuzzlegame": {
    "on": true,
-   "w": 0
+   "w": 0,
+   "latest": 21267
   },
   "io.github.onwdev.molesmasherarcadegame": {
    "on": true,
-   "w": 0
+   "w": 0,
+   "latest": 21267
   },
   "io.github.onwdev.mystictilespuzzlegame": {
    "on": true,
-   "w": 0
+   "w": 0,
+   "latest": 21267
   },
   "io.github.onwdev.neonbreakoutarcadegame": {
    "on": true,
-   "w": 0
+   "w": 0,
+   "latest": 21267
   },
   "io.github.onwdev.neondrivingadventuregame": {
    "on": true,
-   "w": 0
+   "w": 0,
+   "latest": 21268
   },
   "io.github.onwdev.nexus2048puzzlegame": {
    "on": true,
-   "w": 0
+   "w": 0,
+   "latest": 21267
   },
   "io.github.onwdev.oceancleanupstrategygame": {
    "on": true,
-   "w": 0
+   "w": 0,
+   "latest": 21267
   },
   "io.github.onwdev.paddlebouncearcadegame": {
    "on": true,
-   "w": 0
+   "w": 0,
+   "latest": 21267
   },
   "io.github.onwdev.samuraiduelactiongame": {
    "on": true,
-   "w": 0
+   "w": 0,
+   "latest": 21267
   },
   "io.github.onwdev.skybouncerarcadegame": {
    "on": true,
-   "w": 0
+   "w": 0,
+   "latest": 21267
   },
   "io.github.onwdev.snakewormarcadegame": {
    "on": true,
-   "w": 0
+   "w": 0,
+   "latest": 21267
   },
   "io.github.onwdev.spacecleanerarcadegame": {
    "on": true,
-   "w": 0
+   "w": 0,
+   "latest": 21267
   },
   "io.github.onwdev.starfairyarcadegame": {
    "on": true,
-   "w": 0
+   "w": 0,
+   "latest": 21267
   },
   "io.github.onwdev.towerblockspuzzlegame": {
    "on": true,
-   "w": 0
+   "w": 0,
+   "latest": 21267
   },
   "io.github.onwdev.towerstackcasualgame": {
    "on": true,
-   "w": 0
+   "w": 0,
+   "latest": 21267
   },
   "io.github.onwdev.warehousemasterpuzzlegame": {
    "on": true,
-   "w": 0
+   "w": 0,
+   "latest": 21267
   },
   "io.github.onwdev.wordbuilderwordgame": {
    "on": true,
-   "w": 0
+   "w": 0,
+   "latest": 21267
   },
   "io.github.onwdev.wordchainwordgame": {
    "on": true,
-   "w": 0
+   "w": 0,
+   "latest": 21267
   },
   "io.github.onwdev.weatherflowforecastplus": {
    "on": true,
-   "w": 0
+   "w": 0,
+   "latest": 21268
   },
   "io.github.onwdev.horoscopedailyzodiac": {
    "on": true,
-   "w": 0
+   "w": 0,
+   "latest": 21278
   }
  }
 }
